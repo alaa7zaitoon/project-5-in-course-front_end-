@@ -1,0 +1,38 @@
+
+body {
+    background-color: #FFF8EE;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #594675;
+    font-size: 50px;
+
+}
+p{
+    font-size: 20px;
+}
+
+ .book-card {
+    width:20%;
+    display: inline-block;
+    background-color: white;
+    border: 2px solid #cf9310;
+    border-radius: 10px;
+    padding: 15px;
+    margin:auto;
+    margin-bottom:20px;
+    margin-right:5px;
+
+} 
+
+.book-card img {
+    width: 120px;
+    height: 160px;
+}
+
+.book-name {
+    color: #594675;
+    font-weight: bold;
+}
